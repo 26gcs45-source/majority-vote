@@ -56,7 +56,8 @@ no majority
 
 !<img width="853" height="224" alt="image" src="https://github.com/user-attachments/assets/07c8fa6b-1a10-4393-bc9e-822c90120bc9" />
 ]
-![No Majority Output](screenshots/output_no_majority.png)
+!<img width="1077" height="652" alt="image" src="https://github.com/user-attachments/assets/3aeddfb8-0638-4e9b-bd9d-d17e134f0aad" />
+(screenshots/output_no_majority.png)
 
 ## Conclusion
 The Divide and Conquer algorithm was successfully implemented in Python to determine the majority winner in a class election. Breaking the problem into smaller subproblems simplifies verification and ensures reliable results even when no candidate achieves an absolute majority.
