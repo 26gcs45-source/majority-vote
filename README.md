@@ -53,10 +53,8 @@ no majority
 ```
 
 ## Screenshots
-MAJORITY
 !<img width="853" height="224" alt="image" src="https://github.com/user-attachments/assets/07c8fa6b-1a10-4393-bc9e-822c90120bc9" />
 ]
-NO MAJORITY
 !<img width="1077" height="652" alt="image" src="https://github.com/user-attachments/assets/3aeddfb8-0638-4e9b-bd9d-d17e134f0aad" />
 
 
