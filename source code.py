@@ -21,12 +21,20 @@ def find_majority(votes, low, high):
     total_elements = high - low + 1
     left_count = count_votes(votes, low, high, left_cand)
     right_count = count_votes(votes, low, high, right_cand)
-
     # Check if either candidate got more than half the votes
     if left_count > total_elements // 2:
         return left_cand
     if right_count > total_elements // 2:
         return right_cand
-
     # Return None if no majority in this section
     return None
+# --- Main Program ---
+n = int(input("Enter number of votes: "))
+votes = input("Enter the votes separated by space (e.g., A B A A C A A): ").split()
+
+result = find_majority(votes, 0, n - 1)
+
+if result != None:
+    print("majority candidate =", result)
+else:
+    print("no majority")
