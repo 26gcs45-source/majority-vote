@@ -54,8 +54,7 @@ no majority
 
 ## Screenshots
 
-![Majority Candidate Output](<img width="853" height="224" alt="image" src="https://github.com/user-attachments/assets/0c345cbb-94c2-4214-bc75-6e8bee52ad02" />
-)
+![Majority Candidate Output](<img width="853" height="224" alt="image" src="https://github.com/user-attachments/assets/0c345cbb-94c2-4214-bc75-6e8bee52ad02" />)
 ![No Majority Output](screenshots/output_no_majority.png)
 
 ## Conclusion
