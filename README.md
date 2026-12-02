@@ -55,7 +55,7 @@ no majority
 ## Screenshots
 
 !<img width="853" height="224" alt="image" src="https://github.com/user-attachments/assets/07c8fa6b-1a10-4393-bc9e-822c90120bc9" />
-](<img width="853" height="224" alt="image" src="https://github.com/user-attachments/assets/0c345cbb-94c2-4214-bc75-6e8bee52ad02" />)
+]
 ![No Majority Output](screenshots/output_no_majority.png)
 
 ## Conclusion
